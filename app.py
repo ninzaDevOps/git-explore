@@ -1,6 +1,6 @@
 student = {
     "name": "payal",
-    "age" : 20,
+    "age" : 24,
     "course" : "FDE"
 }
 print(student)
